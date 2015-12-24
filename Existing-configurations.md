@@ -2,7 +2,7 @@ You can download these configurations and use them. Right now, there are images 
 
 |  Image       |       |
 | ------------ | ----- |
-| ![sethmap](/sethherr/ergodox_keymaps/master/sethmap.png) | [Seth Herr](https://github.com/sethherr/ergodox_keymaps) |
+| ![sethmap](https://raw.githubusercontent.com/sethherr/ergodox_keymaps/master/sethmap.png) | [Seth Herr](https://github.com/sethherr/ergodox_keymaps) |
 | | [Default ErgoDox EZ configuration]() - what ErgoDox EZs com with |
 | | [Daniel Cardin's](https://tinyurl.com/hgcy39b) |
 | | [German Language OSX keyboard](https://github.com/jackhumbert/qmk_firmware/blob/master/keyboard/ergodox_ez/keymaps/keymap_osx_de.hex) by [sboesebeck](https://github.com/sboesebeck) ([English writeup](http://www.boesebeck.name/?p=1105), [German writeup](http://www.boesebeck.name/?p=1090)) |
